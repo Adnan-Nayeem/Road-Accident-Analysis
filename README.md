@@ -1,10 +1,10 @@
-🚗 Road Accident Data Analysis | Python, SQL & Power BI
+🚗 Road Accident Data Analysis | Python & Power BI
 
 📌 Project Overview
 
 Road accidents are a major public safety concern, and analyzing accident data can help identify patterns, trends, and factors associated with road incidents.
 
-This project focuses on analyzing road accident data using Python, SQL, and Microsoft Power BI. The goal is to transform raw accident data into meaningful insights through data cleaning, exploratory data analysis, SQL queries, and interactive visualizations.
+This project focuses on analyzing road accident data using Python and Microsoft Power BI. The goal is to transform raw accident data into meaningful insights through data cleaning, exploratory data analysis, SQL queries, and interactive visualizations.
 
 The project follows an end-to-end data analytics workflow, starting from raw data preparation and progressing towards dashboard development and insight generation.
 
@@ -13,7 +13,6 @@ The project follows an end-to-end data analytics workflow, starting from raw dat
 - Analyze road accident data to identify important patterns and trends.
 - Clean and preprocess raw datasets to improve data quality.
 - Perform Exploratory Data Analysis (EDA) to understand accident distributions.
-- Use SQL to perform structured data analysis and answer business questions.
 - Develop interactive Power BI dashboards for data visualization.
 - Identify accident-prone patterns based on available data.
 
@@ -24,7 +23,6 @@ Python| Data cleaning and analysis
 Pandas| Data manipulation and preprocessing
 NumPy| Numerical operations
 Matplotlib & Seaborn| Data visualization
-SQL| Data querying and analysis
 Microsoft Power BI| Interactive dashboards
 Excel / CSV| Dataset storage and management
 Git & GitHub| Version control and project hosting
@@ -35,10 +33,8 @@ Road-Accident-Analysis/
 │
 ├── Road Accident Data Cleaning.ipynb
 ├── road_accident_cleaned.csv
-├── SQL/
-│   └── SQL Queries (Coming Soon)
 ├── PowerBI/
-│   └── Road Accident Dashboard (Coming Soon)
+│   └── Road Accident Dashboard
 │
 └── README.md
 
@@ -93,7 +89,6 @@ Final analysis areas will depend on the available dataset columns.
 - [x] Python data cleaning and preprocessing.
 - [x] Cleaned dataset preparation.
 - [ ] Exploratory Data Analysis.
-- [ ] SQL-based analysis.
 - [ ] Power BI dashboard development.
 - [ ] Final insights and documentation.
 
@@ -102,6 +97,8 @@ Final analysis areas will depend on the available dataset columns.
 Explore the interactive Road Accident Analysis Dashboard created using Microsoft Power BI.
 
 [View Power BI Dashboard](https://app.powerbi.com/groups/me/reports/33217b8a-ab98-403c-8740-0157b3f838b5?ctid=a57f7d92-038e-4d4c-8265-7cd2beb33b34&pbi_source=linkShare)
+
+<img width="1007" height="559" alt="WhatsApp Image 2026-12-07 at 6 14 15 PM" src="https://github.com/user-attachments/assets/486cd5e4-c6d2-4ba3-bc4e-e19cd1cdc8f8" />
 
 💡 Expected Outcome
 
