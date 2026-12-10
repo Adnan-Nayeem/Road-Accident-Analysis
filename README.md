@@ -97,6 +97,12 @@ Final analysis areas will depend on the available dataset columns.
 - [ ] Power BI dashboard development.
 - [ ] Final insights and documentation.
 
+## 📊 Power BI Dashboard
+
+Explore the interactive Road Accident Analysis Dashboard created using Microsoft Power BI.
+
+[View Power BI Dashboard](https://app.powerbi.com/groups/me/reports/33217b8a-ab98-403c-8740-0157b3f838b5?ctid=a57f7d92-038e-4d4c-8265-7cd2beb33b34&pbi_source=linkShare)
+
 💡 Expected Outcome
 
 The project aims to convert raw road accident data into meaningful analytical insights and present them through interactive visualizations.
